@@ -6,16 +6,16 @@ Thunderbolt 3 Unblocker is **known** to work on the following versions of macOS:
 
 If you are having issues and are running one of these versions, most likely the issue is not with Thunderbolt 3 Unblocker.
 
-Thunderbolt 3 Unblocker's job is to *unblock* the system from loading the appropriate drivers for an accessory. The accessory will not work as expected if the system does not have a driver that supports the accessory.
+Thunderbolt 3 Unblocker's job is to *unblock* the system from loading the appropriate drivers for an peripheral. The peripheral will not work as expected if the system does not have a driver that supports the peripheral.
 
 **If you are referring to a Thunderbolt dock such as the Dell TB16, please [review this issue](https://github.com/rgov/Thunderbolt3Unblocker/issues/28).** This is the most commonly reported issue.
 
 
 ## How tell if Thunderbolt 3 Unblocker is working
 
-1. Start with the accessory unplugged.
+1. Start with the peripheral unplugged.
 2. Load Thunderbolt 3 Unblocker if it is not yet loaded.
-3. Plug the accessory in.
+3. Plug the peripheral in.
 4. In Terminal.app, run `system_profiler SPThunderboltDataType | grep 'Unsupported' || echo 'Looks good!'`
 
 If Thunderbolt 3 Unblocker is working, you will see the text "Looks good!" appear. **In this case, the issue with your device is unrelated to Thunderbolt 3 Unblocker, and cannot be fixed by this project.**
