@@ -8,7 +8,7 @@ If you are having issues and are running one of these versions, most likely the 
 
 Thunderbolt 3 Unblocker's job is to *unblock* the system from loading the appropriate drivers for an accessory. The accessory will not work as expected if the system does not have a driver that supports the accessory.
 
-**If you are referring to a Thunderbolt dock such as the Dell TB16, please review issue #28.** This is the most commonly reported issue.
+**If you are referring to a Thunderbolt dock such as the Dell TB16, please [review this issue](https://github.com/rgov/Thunderbolt3Unblocker/issues/28).** This is the most commonly reported issue.
 
 
 ## How tell if Thunderbolt 3 Unblocker is working
