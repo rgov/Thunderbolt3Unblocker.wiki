@@ -11,7 +11,7 @@ Thunderbolt 3 Unblocker's job is to *unblock* the system from loading the approp
 **If you are referring to a Thunderbolt dock such as the Dell TB16, please [review this issue](https://github.com/rgov/Thunderbolt3Unblocker/issues/28).** This is the most commonly reported issue.
 
 
-## How tell if Thunderbolt 3 Unblocker is working
+## How to tell if Thunderbolt 3 Unblocker is working
 
 1. Start with the peripheral unplugged.
 2. Load Thunderbolt 3 Unblocker if it is not yet loaded.
