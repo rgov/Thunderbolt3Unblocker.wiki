@@ -1,6 +1,7 @@
 Thunderbolt 3 Unblocker is **known** to work on the following versions of macOS:
 
-* macOS Mojave (all versions up to 10.14.6 beta)
+* macOS Catalina (version 10.15.0)
+* macOS Mojave (all versions up to 10.14.6)
 * macOS High Sierra (all versions up to 10.13.6)
 * macOS Sierra (all versions up to 10.12.6)
 
